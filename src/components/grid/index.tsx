@@ -18,7 +18,7 @@ import {
 	MapCard,
 	ResumeCard,
 	IconCard,
-	StationUICard,
+	PaymentEngineCard,
 	AllianceDaoCard,
 	AllianceLandingCard,
 	DeveloperLandingCard,
@@ -181,7 +181,7 @@ const Grid = () => {
 					}}
         >
 					<BlurFade delay={0.50}>
-						<StationUICard />
+						<PaymentEngineCard />
 					</BlurFade>
 				</div>
 				<div
