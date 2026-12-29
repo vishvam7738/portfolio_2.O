@@ -7,13 +7,13 @@ import { ThemeProvider } from "next-themes";
 
 export const metadata: Metadata = {
   title: "Vishvam Agarwal - Portfolio",
-  description: "A portfolio of Vishvam Agarwal, a Front-end Software Engineer based in Jaipur, Rajasthan.",
+  description: "A portfolio of Vishvam Agarwal, a Software Engineer based in Noida, Uttar Pradesh.",
   authors: [
     { name: "Vishvam Agarwal", url: "" },
   ],
   openGraph: {
     title: "Vishvam Agarwal - Portfolio",
-    description: "A portfolio of Vishvam Agarwal, a Front-end Software Engineer based in Jaipur, Rajasthan.",
+    description: "A portfolio of Vishvam Agarwal, a Software Engineer based in Noida, Uttar Pradesh.",
     url: "",
     siteName: "Vishvam Agarwal - Portfolio",
     type: "website",

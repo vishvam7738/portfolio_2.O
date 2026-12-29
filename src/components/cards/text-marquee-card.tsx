@@ -3,6 +3,8 @@ import { Fragment } from "react"
 import Marquee from "react-fast-marquee"
 import CardWrapper from "@/components/cards/card-wrapper"
 
+const bannerItems = ["BACKEND", "FINTECH", "MICROSERVICES", "AI AGENTS"]
+
 const TextMarqueeCard = () => {
   return (
     <CardWrapper>
@@ -16,24 +18,19 @@ const TextMarqueeCard = () => {
                 margin: "auto"
               }}
             >
-              PERSONAL <b className="ml-1.5">PORTFOLIO</b>{" "}
-              {Array(4)
-                .fill(0)
-                .map((_, index) => (
+              {Array(3)
+                .fill(bannerItems)
+                .flat()
+                .map((item, index) => (
                   <Fragment key={index}>
+                    <span className={index % 2 ? "font-bold" : ""}>{item}</span>
                     <img
                       src="/star1.svg"
-                      alt="Star"
+                      alt=""
                       className="h-4 w-4 mx-2"
-                    />{" "}
-                    PERSONAL <b className="ml-1.5">PORTFOLIO</b>{" "}
+                    />
                   </Fragment>
                 ))}
-                <img
-                  src="/star1.svg"
-                  alt="Star"
-                  className="h-4 w-4 mx-2"
-                />
               </Marquee>
             </span>
         </div>

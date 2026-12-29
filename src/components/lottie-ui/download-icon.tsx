@@ -52,7 +52,7 @@ const Download = () => {
 
   return (
     <a
-      href="https://drive.google.com/uc?export=download&id=1uk4GpMNs3ovkED1gcu7A7y3LuYFJPehq
+      href="https://drive.google.com/uc?export=download&id=15oU63nJ6XHqxYUJfPHQVMDAuQMp9Iatj
 
 "
       download

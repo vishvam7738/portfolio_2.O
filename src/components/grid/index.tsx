@@ -20,9 +20,7 @@ import {
 	IconCard,
 	StationUICard,
 	AllianceDaoCard,
-	StationSetupCard,
 	AllianceLandingCard,
-	StationLandingCard,
 	DeveloperLandingCard,
 } from "@/components/cards";
 
@@ -150,7 +148,7 @@ const Grid = () => {
           }}
         >
 					<BlurFade delay={0.30}>
-						<IconCard title="Email" link="https://mail.google.com/mail/?view=cm&fs=1&to=vishvam.agarwal084@gmail.com&su=Subject&body=Body%20of%20the%20email" />
+						<IconCard title="Email" link="https://mail.google.com/mail/?view=cm&fs=1&to=vishvam.agarwal084@gmail.com" />
 					</BlurFade>
         </div>
         <div
@@ -184,28 +182,6 @@ const Grid = () => {
         >
 					<BlurFade delay={0.50}>
 						<StationUICard />
-					</BlurFade>
-				</div>
-				<div
-					key="station-landing"
-					className={cn(styles.itemGrab, styles.item)}
-					style={{
-						transitionDuration: isMounted ? "700ms" : "0ms"
-					}}
-        >
-					<BlurFade delay={0.55}>
-						<StationLandingCard />
-					</BlurFade>
-				</div>
-				<div
-					key="station-setup"
-					className={cn(styles.itemGrab, styles.item)}
-					style={{
-						transitionDuration: isMounted ? "700ms" : "0ms"
-					}}
-        >
-					<BlurFade delay={0.60}>
-						<StationSetupCard />
 					</BlurFade>
 				</div>
 				<div

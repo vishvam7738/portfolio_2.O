@@ -55,22 +55,12 @@ export const layouts = {
       },
       {
         i: "station-ui",
-        x: 0, y: 10, w: 6, h: 6,
-        isResizable: false,
-      },
-      {
-        i: "station-landing",
-        x: 6, y: 11, w: 6, h: 7,
+        x: 0, y: 10, w: 6, h: 7,
         isResizable: false,
       },
       {
         i: "alliance-dao",
-        x: 0, y: 16, w: 6, h: 7,
-        isResizable: false,
-      },
-      {
-        i: "station-setup",
-        x: 6, y: 18, w: 6, h: 7,
+        x: 6, y: 11, w: 6, h: 6,
         isResizable: false,
       },
       {
@@ -141,18 +131,8 @@ export const layouts = {
         isResizable: false,
       },
       {
-        i: "station-landing",
-        x: 6, y: 22, w: 5, h: 8,
-        isResizable: false,
-      },
-      {
         i: "alliance-dao",
-        x: 0, y: 30, w: 5, h: 8,
-        isResizable: false,
-      },
-      {
-        i: "station-setup",
-        x: 5, y: 30, w: 5, h: 8,
+        x: 5, y: 22, w: 5, h: 8,
         isResizable: false,
       },
       {
@@ -169,17 +149,17 @@ export const layouts = {
     sm: [ // 0px - 813px
       {
         i: "bio",
-        x: 0, y: 1, w: 4, h: 6,
+        x: 0, y: 1, w: 4, h: 7,
         isResizable: false,
       },
       {
         i: "theme-toggle",
-        x: 0, y: 7, w: 4, h: 5,
+        x: 0, y: 8, w: 4, h: 5,
         isResizable: false,
       },
       {
         i: "map",
-        x: 0, y: 12, w: 4, h: 4,
+        x: 0, y: 13, w: 4, h: 4,
         isResizable: false,
       },
       {
@@ -189,62 +169,52 @@ export const layouts = {
       },
       {
         i: "linkedin",
-        x: 0, y: 16, w: 2, h: 3,
+        x: 0, y: 17, w: 2, h: 3,
         isResizable: false,
       },
       {
         i: "github",
-        x: 2, y: 16, w: 2, h: 3,
+        x: 2, y: 17, w: 2, h: 3,
         isResizable: false,
       },
       {
         i: "codepen",
-        x: 0, y: 19, w: 2, h: 3,
+        x: 0, y: 20, w: 2, h: 3,
         isResizable: false,
       },
       {
         i: "email",
-        x: 2, y: 19, w: 2, h: 3,
+        x: 2, y: 20, w: 2, h: 3,
         isResizable: false,
       },
       {
         i: "my-stack",
-        x: 0, y: 22, w: 4, h: 6,
+        x: 0, y: 23, w: 4, h: 6,
         isResizable: false,
       },
       {
         i: "jobs",
-        x: 0, y: 28, w: 4, h: 16,
+        x: 0, y: 29, w: 4, h: 16,
         isResizable: false,
       },
       {
         i: "station-ui",
-        x: 0, y: 44, w: 6, h: 10,
-        isResizable: false,
-      },
-      {
-        i: "station-landing",
-        x: 0, y: 54, w: 6, h: 10,
-        isResizable: false,
-      },
-      {
-        i: "station-setup",
-        x: 0, y: 64, w: 6, h: 10,
+        x: 0, y: 45, w: 6, h: 10,
         isResizable: false,
       },
       {
         i: "alliance-dao",
-        x: 0, y: 74, w: 6, h: 10,
+        x: 0, y: 55, w: 6, h: 10,
         isResizable: false,
       },
       {
         i: "alliance-landing",
-        x: 0, y: 84, w: 6, h: 10,
+        x: 0, y: 85, w: 6, h: 10,
         isResizable: false,
       },
       {
         i: "developer-landing",
-        x: 0, y: 94, w: 6, h: 10,
+        x: 0, y: 95, w: 6, h: 10,
         isResizable: false,
       },
     ],
