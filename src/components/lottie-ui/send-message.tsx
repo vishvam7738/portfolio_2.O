@@ -50,11 +50,13 @@ const SendmessageIcon = ({ link, lottieName }: { link: string, lottieName: strin
     lot.default.stop(lottieName);
   }
 
+  // Other pages of this site open in the same tab.
+  const newTab = link.startsWith("/") ? {} : { target: "_blank", rel: "noreferrer noopener" };
+
   return (
     <a
       href={link}
-      target='_blank'
-      rel='noreferrer noopener'
+      {...newTab}
       className="relative h-12 w-12 z-10 hover:bg-white dark:hover:bg-zinc-700/25 hover:border border-white/10 flex items-center justify-center rounded-full transition-all"
     >
       <div

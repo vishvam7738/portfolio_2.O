@@ -1,0 +1,26 @@
+{
+  "killedMs": 585,
+  "restartedMs": 2924,
+  "payments": [
+    { "id": 1, "paid": false, "decidedMs": 1495, "finishedMs": 8066 },
+    { "id": 2, "paid": true, "decidedMs": 137, "finishedMs": 138 },
+    { "id": 3, "paid": false, "decidedMs": 808, "finishedMs": 5203 },
+    { "id": 4, "paid": false, "decidedMs": 264, "finishedMs": 265 },
+    { "id": 5, "paid": false, "decidedMs": 1049, "finishedMs": 7534 },
+    { "id": 6, "paid": false, "decidedMs": 291, "finishedMs": 292 },
+    { "id": 7, "paid": true, "decidedMs": 1085, "finishedMs": 5939 },
+    { "id": 8, "paid": true, "decidedMs": 845, "finishedMs": 6247 },
+    { "id": 9, "paid": true, "decidedMs": 1145, "finishedMs": 5566 },
+    { "id": 10, "paid": true, "decidedMs": 1367, "finishedMs": 5371 },
+    { "id": 11, "paid": true, "decidedMs": 1627, "finishedMs": 5546 },
+    { "id": 12, "paid": true, "decidedMs": 1247, "finishedMs": 5470 },
+    { "id": 13, "paid": true, "decidedMs": 1465, "finishedMs": 10339 },
+    { "id": 14, "paid": true, "decidedMs": 266, "finishedMs": 6330 },
+    { "id": 15, "paid": true, "decidedMs": 447, "finishedMs": 448 },
+    { "id": 16, "paid": true, "decidedMs": 1291, "finishedMs": 5901 },
+    { "id": 17, "paid": false, "decidedMs": 978, "finishedMs": 6161 },
+    { "id": 18, "paid": true, "decidedMs": 6641, "finishedMs": 6643 },
+    { "id": 19, "paid": true, "decidedMs": 666, "finishedMs": 5417 },
+    { "id": 20, "paid": false, "decidedMs": 364, "finishedMs": 365 }
+  ]
+}
